@@ -8,6 +8,8 @@
     "start": "npm run build && tsx server/index.ts",
     "models": "tsx scripts/models.ts",
     "bench": "tsx scripts/bench.ts",
+    "snapshot": "tsx scripts/snapshot.ts",
+    "build:pages": "vite build --config vite.config.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

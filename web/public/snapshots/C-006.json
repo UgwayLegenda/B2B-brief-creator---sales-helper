@@ -1,0 +1,351 @@
+{
+ "clientId": "C-006",
+ "clientName": "ООО «ПрофСервис»",
+ "generatedAt": "2026-12-08T12:16:43.793Z",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "timing": {
+  "totalMs": 5598,
+  "llmMs": 5598,
+  "attempts": 1
+ },
+ "header": {
+  "dealName": "Договор на техническое обслуживание",
+  "status": {
+   "id": "deal.status",
+   "label": "Статус сделки",
+   "value": "Первичный контакт",
+   "source": "CRM",
+   "date": "2026-11-28",
+   "dateKind": "recorded"
+  },
+  "amount": {
+   "id": "deal.amount_rub",
+   "label": "Сумма сделки",
+   "value": null,
+   "source": null,
+   "date": null,
+   "dateKind": "recorded"
+  }
+ },
+ "quality": {
+  "level": "sparse",
+  "label": "Недостаточно данных",
+  "missing": [
+   {
+    "code": "missing_amount",
+    "label": "Не указана сумма сделки",
+    "factId": "deal.amount_rub"
+   },
+   {
+    "code": "missing_decision_date",
+    "label": "Не указана ожидаемая дата решения",
+    "factId": "deal.expected_decision_date"
+   },
+   {
+    "code": "missing_next_step",
+    "label": "Не указан следующий шаг",
+    "factId": "deal.next_step"
+   },
+   {
+    "code": "no_communication_history",
+    "label": "Нет истории коммуникаций",
+    "factId": "gap.communications"
+   },
+   {
+    "code": "no_agreements",
+    "label": "Нет договорённостей",
+    "factId": "gap.agreements"
+   }
+  ],
+  "conflicts": []
+ },
+ "clientAndDeal": {
+  "summary": {
+   "text": "ООО «ПрофСервис» — компания в отрасли технического обслуживания коммерческой недвижимости, оказывает услуги технического обслуживания зданий. Сделка «Договор на техническое обслуживание» находится на стадии «Первичный контакт», контактное лицо — Дмитрий Волков, управляющий. Сумма сделки не указана, ожидаемая дата решения не указана.",
+   "refs": [
+    "client.name",
+    "client.industry",
+    "client.description",
+    "deal.name",
+    "deal.status",
+    "client.contact",
+    "deal.amount_rub",
+    "deal.expected_decision_date"
+   ],
+   "refViews": [
+    {
+     "id": "client.name",
+     "label": "Организация",
+     "value": "ООО «ПрофСервис»",
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "client.industry",
+     "label": "Отрасль",
+     "value": "Техническое обслуживание коммерческой недвижимости",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "client.description",
+     "label": "Описание деятельности",
+     "value": "Компания оказывает услуги технического обслуживания зданий",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "deal.name",
+     "label": "Сделка",
+     "value": "Договор на техническое обслуживание",
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.status",
+     "label": "Статус сделки",
+     "value": "Первичный контакт",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "client.contact",
+     "label": "Контактное лицо",
+     "value": "Дмитрий Волков, управляющий",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "deal.amount_rub",
+     "label": "Сумма сделки",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.expected_decision_date",
+     "label": "Ожидаемая дата решения",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  "client": [
+   {
+    "id": "client.industry",
+    "label": "Отрасль",
+    "value": "Техническое обслуживание коммерческой недвижимости",
+    "source": "CRM",
+    "date": "2026-11-28",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "client.description",
+    "label": "Описание деятельности",
+    "value": "Компания оказывает услуги технического обслуживания зданий",
+    "source": "CRM",
+    "date": "2026-11-28",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "client.contact",
+    "label": "Контактное лицо",
+    "value": "Дмитрий Волков, управляющий",
+    "source": "CRM",
+    "date": "2026-11-28",
+    "dateKind": "recorded"
+   }
+  ],
+  "deal": [
+   {
+    "id": "deal.status",
+    "label": "Статус сделки",
+    "value": "Первичный контакт",
+    "source": "CRM",
+    "date": "2026-11-28",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.amount_rub",
+    "label": "Сумма сделки",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.expected_decision_date",
+    "label": "Ожидаемая дата решения",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.next_step",
+    "label": "Следующий шаг",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   }
+  ]
+ },
+ "communications": {
+  "summary": {
+   "text": "Истории коммуникаций нет.",
+   "refs": [
+    "gap.communications"
+   ],
+   "refViews": [
+    {
+     "id": "gap.communications",
+     "label": "Нет истории коммуникаций",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  "items": []
+ },
+ "agreementsAndQuestions": {
+  "summary": {
+   "text": "Договорённостей нет. Открытый вопрос: уточнить потребность клиента и планируемый объём услуг. Следующий шаг не указан.",
+   "refs": [
+    "gap.agreements",
+    "q.0",
+    "deal.next_step"
+   ],
+   "refViews": [
+    {
+     "id": "gap.agreements",
+     "label": "Нет договорённостей",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "q.0",
+     "label": "Открытый вопрос",
+     "value": "Уточнить потребность клиента и планируемый объём услуг.",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "deal.next_step",
+     "label": "Следующий шаг",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  "agreements": [],
+  "openQuestions": [
+   {
+    "id": "q.0",
+    "label": "Открытый вопрос",
+    "value": "Уточнить потребность клиента и планируемый объём услуг.",
+    "source": "CRM",
+    "date": "2026-11-28",
+    "dateKind": "recorded"
+   }
+  ]
+ },
+ "keyPoints": [
+  {
+   "text": "Сделка на стадии первичного контакта — предстоит выявить потребность и планируемый объём услуг.",
+   "refs": [
+    "deal.status",
+    "q.0"
+   ],
+   "refViews": [
+    {
+     "id": "deal.status",
+     "label": "Статус сделки",
+     "value": "Первичный контакт",
+     "source": "CRM",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "q.0",
+     "label": "Открытый вопрос",
+     "value": "Уточнить потребность клиента и планируемый объём услуг.",
+     "source": "CRM",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "text": "Контактное лицо — Дмитрий Волков, управляющий.",
+   "refs": [
+    "client.contact"
+   ],
+   "refViews": [
+    {
+     "id": "client.contact",
+     "label": "Контактное лицо",
+     "value": "Дмитрий Волков, управляющий",
+     "source": "CRM",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "text": "Пробелы: не указаны сумма сделки и ожидаемая дата решения.",
+   "refs": [
+    "deal.amount_rub",
+    "deal.expected_decision_date"
+   ],
+   "refViews": [
+    {
+     "id": "deal.amount_rub",
+     "label": "Сумма сделки",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.expected_decision_date",
+     "label": "Ожидаемая дата решения",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  {
+   "text": "Следующий шаг не зафиксирован, истории коммуникаций и договорённостей нет.",
+   "refs": [
+    "deal.next_step",
+    "gap.communications",
+    "gap.agreements"
+   ],
+   "refViews": [
+    {
+     "id": "deal.next_step",
+     "label": "Следующий шаг",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "gap.communications",
+     "label": "Нет истории коммуникаций",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "gap.agreements",
+     "label": "Нет договорённостей",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  }
+ ]
+}

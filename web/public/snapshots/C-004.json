@@ -1,0 +1,356 @@
+{
+ "clientId": "C-004",
+ "clientName": "ООО «СеверСтройКомплект»",
+ "generatedAt": "2026-12-08T12:16:33.436Z",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "timing": {
+  "totalMs": 12336,
+  "llmMs": 12336,
+  "attempts": 1
+ },
+ "header": {
+  "dealName": "Поставка отделочных материалов",
+  "status": {
+   "id": "deal.status",
+   "label": "Статус сделки",
+   "value": "Квалификация",
+   "source": "CRM",
+   "date": "2026-12-02",
+   "dateKind": "recorded"
+  },
+  "amount": {
+   "id": "deal.amount_rub",
+   "label": "Сумма сделки",
+   "value": null,
+   "source": null,
+   "date": null,
+   "dateKind": "recorded"
+  }
+ },
+ "quality": {
+  "level": "incomplete",
+  "label": "Данные неполные",
+  "missing": [
+   {
+    "code": "missing_contact",
+    "label": "Не указано контактное лицо",
+    "factId": "client.contact"
+   },
+   {
+    "code": "missing_amount",
+    "label": "Не указана сумма сделки",
+    "factId": "deal.amount_rub"
+   },
+   {
+    "code": "missing_decision_date",
+    "label": "Не указана ожидаемая дата решения",
+    "factId": "deal.expected_decision_date"
+   },
+   {
+    "code": "no_agreements",
+    "label": "Нет договорённостей",
+    "factId": "gap.agreements"
+   }
+  ],
+  "conflicts": []
+ },
+ "clientAndDeal": {
+  "summary": {
+   "text": "ООО «СеверСтройКомплект» — поставщик материалов для коммерческого строительства, отрасль — строительные материалы и комплектация объектов. Сделка «Поставка отделочных материалов» находится на стадии квалификации. Сумма сделки и ожидаемая дата решения не указаны.",
+   "refs": [
+    "client.name",
+    "client.industry",
+    "client.description",
+    "deal.name",
+    "deal.status",
+    "deal.amount_rub",
+    "deal.expected_decision_date"
+   ],
+   "refViews": [
+    {
+     "id": "client.name",
+     "label": "Организация",
+     "value": "ООО «СеверСтройКомплект»",
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "client.industry",
+     "label": "Отрасль",
+     "value": "Строительные материалы и комплектация объектов",
+     "source": "CRM",
+     "date": "2026-12-02"
+    },
+    {
+     "id": "client.description",
+     "label": "Описание деятельности",
+     "value": "Поставщик материалов для коммерческого строительства",
+     "source": "CRM",
+     "date": "2026-12-02"
+    },
+    {
+     "id": "deal.name",
+     "label": "Сделка",
+     "value": "Поставка отделочных материалов",
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.status",
+     "label": "Статус сделки",
+     "value": "Квалификация",
+     "source": "CRM",
+     "date": "2026-12-02"
+    },
+    {
+     "id": "deal.amount_rub",
+     "label": "Сумма сделки",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.expected_decision_date",
+     "label": "Ожидаемая дата решения",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  "client": [
+   {
+    "id": "client.industry",
+    "label": "Отрасль",
+    "value": "Строительные материалы и комплектация объектов",
+    "source": "CRM",
+    "date": "2026-12-02",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "client.description",
+    "label": "Описание деятельности",
+    "value": "Поставщик материалов для коммерческого строительства",
+    "source": "CRM",
+    "date": "2026-12-02",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "client.contact",
+    "label": "Контактное лицо",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   }
+  ],
+  "deal": [
+   {
+    "id": "deal.status",
+    "label": "Статус сделки",
+    "value": "Квалификация",
+    "source": "CRM",
+    "date": "2026-12-02",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.amount_rub",
+    "label": "Сумма сделки",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.expected_decision_date",
+    "label": "Ожидаемая дата решения",
+    "value": null,
+    "source": null,
+    "date": null,
+    "dateKind": "recorded"
+   },
+   {
+    "id": "deal.next_step",
+    "label": "Следующий шаг",
+    "value": "Уточнить контактное лицо и объём потребности",
+    "source": "Заметка о звонке",
+    "date": "2026-12-03",
+    "dateKind": "recorded"
+   }
+  ]
+ },
+ "communications": {
+  "summary": {
+   "text": "Зафиксирован один телефонный звонок 2026-12-03: клиент запросил предварительную информацию о категориях материалов. Контактное лицо не зафиксировано.",
+   "refs": [
+    "comm.0",
+    "client.contact"
+   ],
+   "refViews": [
+    {
+     "id": "comm.0",
+     "label": "Коммуникация",
+     "value": "Клиент запросил предварительную информацию о категориях материалов. Контактное лицо не зафиксировано.",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    },
+    {
+     "id": "client.contact",
+     "label": "Контактное лицо",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "comm.0",
+    "label": "Коммуникация",
+    "value": "Клиент запросил предварительную информацию о категориях материалов. Контактное лицо не зафиксировано.",
+    "source": "Заметка о звонке",
+    "date": "2026-12-03",
+    "dateKind": "event",
+    "extra": "Телефонный звонок"
+   }
+  ]
+ },
+ "agreementsAndQuestions": {
+  "summary": {
+   "text": "Договорённостей нет. Открыты вопросы: кто отвечает за выбор поставщика и каков ориентировочный объём закупки. Следующий шаг — уточнить контактное лицо и объём потребности.",
+   "refs": [
+    "gap.agreements",
+    "q.0",
+    "q.1",
+    "deal.next_step"
+   ],
+   "refViews": [
+    {
+     "id": "gap.agreements",
+     "label": "Нет договорённостей",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "q.0",
+     "label": "Открытый вопрос",
+     "value": "Кто отвечает за выбор поставщика?",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    },
+    {
+     "id": "q.1",
+     "label": "Открытый вопрос",
+     "value": "Каков ориентировочный объём закупки?",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    },
+    {
+     "id": "deal.next_step",
+     "label": "Следующий шаг",
+     "value": "Уточнить контактное лицо и объём потребности",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "agreements": [],
+  "openQuestions": [
+   {
+    "id": "q.0",
+    "label": "Открытый вопрос",
+    "value": "Кто отвечает за выбор поставщика?",
+    "source": "Заметка о звонке",
+    "date": "2026-12-03",
+    "dateKind": "recorded"
+   },
+   {
+    "id": "q.1",
+    "label": "Открытый вопрос",
+    "value": "Каков ориентировочный объём закупки?",
+    "source": "Заметка о звонке",
+    "date": "2026-12-03",
+    "dateKind": "recorded"
+   }
+  ]
+ },
+ "keyPoints": [
+  {
+   "text": "Перед звонком уточнить контактное лицо: в данных его нет.",
+   "refs": [
+    "client.contact",
+    "comm.0"
+   ],
+   "refViews": [
+    {
+     "id": "client.contact",
+     "label": "Контактное лицо",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "comm.0",
+     "label": "Коммуникация",
+     "value": "Клиент запросил предварительную информацию о категориях материалов. Контактное лицо не зафиксировано.",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "text": "Выяснить, кто отвечает за выбор поставщика.",
+   "refs": [
+    "q.0"
+   ],
+   "refViews": [
+    {
+     "id": "q.0",
+     "label": "Открытый вопрос",
+     "value": "Кто отвечает за выбор поставщика?",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "text": "Выяснить ориентировочный объём закупки.",
+   "refs": [
+    "q.1"
+   ],
+   "refViews": [
+    {
+     "id": "q.1",
+     "label": "Открытый вопрос",
+     "value": "Каков ориентировочный объём закупки?",
+     "source": "Заметка о звонке",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "text": "Сумма сделки и ожидаемая дата решения не указаны — данных для планирования нет.",
+   "refs": [
+    "deal.amount_rub",
+    "deal.expected_decision_date"
+   ],
+   "refViews": [
+    {
+     "id": "deal.amount_rub",
+     "label": "Сумма сделки",
+     "value": null,
+     "source": null,
+     "date": null
+    },
+    {
+     "id": "deal.expected_decision_date",
+     "label": "Ожидаемая дата решения",
+     "value": null,
+     "source": null,
+     "date": null
+    }
+   ]
+  }
+ ]
+}

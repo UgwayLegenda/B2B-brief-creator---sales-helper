@@ -134,7 +134,7 @@ function Kpi({ icon, label, f, conflicts, missingText }: { icon: string; label: 
   );
 }
 
-export function BriefingView({ b, onRegenerate, onBack }: { b: Briefing; onRegenerate: () => void; onBack: () => void }) {
+export function BriefingView({ b, snapshot, onRegenerate, onBack }: { b: Briefing; snapshot?: boolean; onRegenerate: () => void; onBack: () => void }) {
   const cf = b.quality.conflicts;
   const miss = b.quality.missing;
   const missIn = (pred: (id: string) => boolean) => miss.filter((m) => pred(m.factId)).length;
@@ -167,8 +167,8 @@ export function BriefingView({ b, onRegenerate, onBack }: { b: Briefing; onRegen
           </div>
           <div className="bhead-right">
             <QualityBadge level={b.quality.level} label={b.quality.label} />
-            <div className="gen"><Icon name="clock" size={14} />{fmtTs(b.generatedAt)} · {(b.timing.totalMs / 1000).toFixed(1)} с · {b.model}</div>
-            <button className="btn" onClick={onRegenerate}><Icon name="refresh" size={16} />Сформировать заново</button>
+            <div className="gen"><Icon name="clock" size={14} />{snapshot ? "Снимок реального запуска: " : ""}{fmtTs(b.generatedAt)} · {(b.timing.totalMs / 1000).toFixed(1)} с · {b.model}</div>
+            {!snapshot && <button className="btn" onClick={onRegenerate}><Icon name="refresh" size={16} />Сформировать заново</button>}
           </div>
         </div>
         <div className="kpis">

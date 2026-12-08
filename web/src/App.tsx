@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import type { ApiError, Briefing, ClientCard, QualityLevel } from "../../shared/types";
+import type { Briefing, ClientCard, QualityLevel } from "../../shared/types";
+import { getBriefing, getClients, isStatic } from "./api";
 import { BriefingView } from "./BriefingView";
 
 const CLIENT_TIMEOUT_MS = 60_000;
@@ -24,8 +25,7 @@ export function App() {
   const reqRef = useRef(0);
 
   useEffect(() => {
-    fetch("/api/clients")
-      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    getClients()
       .then(setClients)
       .catch(() => setLoadErr("Не удалось загрузить список клиентов. Проверьте, что сервер запущен."));
   }, []);
@@ -36,14 +36,9 @@ export function App() {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), CLIENT_TIMEOUT_MS);
     try {
-      const r = await fetch("/api/briefing", {
-        method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ clientId: id }), signal: ctl.signal,
-      });
-      const body = await r.json().catch(() => null);
+      const briefing = await getBriefing(id, ctl.signal);
       if (req !== reqRef.current) return; // устаревший ответ другого запроса
-      if (!r.ok) throw new Error((body as ApiError | null)?.error?.message ?? `Ошибка сервера (${r.status})`);
-      setState({ s: "done", id, briefing: body as Briefing });
+      setState({ s: "done", id, briefing });
     } catch (e: any) {
       if (req !== reqRef.current) return;
       const message = e?.name === "AbortError" ? "Превышено время ожидания (60 с)." : e?.message ?? "Неизвестная ошибка";
@@ -62,7 +57,7 @@ export function App() {
   if (state.s === "done")
     return (
       <Shell>
-        <BriefingView key={state.briefing.generatedAt} b={state.briefing} onRegenerate={() => generate(state.id)} onBack={back} />
+        <BriefingView key={state.briefing.generatedAt} b={state.briefing} snapshot={isStatic} onRegenerate={() => generate(state.id)} onBack={back} />
       </Shell>
     );
 
@@ -100,6 +95,7 @@ export function App() {
         <h2>Подготовка к звонку</h2>
         <p className="muted">Выберите клиента — AI соберёт сводку по клиенту, сделке, коммуникациям и договорённостям. Каждый факт указан с источником и датой.</p>
       </section>
+      {isStatic && <div className="alert info">Демо на сохранённых результатах реальных запусков модели через API. Новые briefing здесь не формируются — для этого запустите локальную версию.</div>}
       {loadErr && <div className="alert bad">{loadErr}</div>}
       <div className="layout">
         <ul className="list">

@@ -56,7 +56,7 @@ web/src/
 ```
 ## Запуск проекта через github-pages
 
-По ссылке: 
+По ссылке: https://ugwaylegenda.github.io/B2B-brief-creator---sales-helper/ 
 
 
 ## Запуск проекта локально
